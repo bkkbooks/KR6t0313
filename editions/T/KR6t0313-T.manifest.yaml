@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6t0313/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0313/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0313_001-T.yaml, hash: 'sha256:3e15b40b0c8b22bac77c4efd8b35460448afd44ee4d0b9a01d8e2805ac326704'}
+  - {seq: 2, filename: KR6t0313_002-T.yaml, hash: 'sha256:15f0c2755f9f2ee32be6ec21297cb6cf2d60108f65d0b6df78180106ddc6bf1e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0313_001-T.markers.yaml, hash: 'sha256:d44666a63612a4f8fbf9d14a072872662e8d212c98b0eed0edd6553fdcecfaf7'}
+  - {seq: 2, role: markers, filename: assets/KR6t0313_002-T.markers.yaml, hash: 'sha256:708660c8b48e6d735b48c92e24deed218817e0e17360e04f799ddc5112657a2d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 392
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 18619
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0313_T_002-0766b19.h.2
+    span:
+    - body
+    - 0
+    - 18619
+  label: 隱元和尚黄檗清規
+  type: section
+  level: 2
+metadata:
+  title: 黄檗清規
+  identifiers:
+    krp: KR6t0313
+    canon: T
+    vol: '82'
+    'no': '2607'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0313.xml
+  edition:
+    short: T
+hash: sha256:7447adc9e5a979b3ded72bb88b26e947f7048b7651ddad127a38cc881e17254a
